@@ -1,0 +1,10 @@
+{
+    "display_name": "st-chatu8-request-patch",
+    "loading_order": 8,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "local request patch",
+    "version": "1.0.0",
+    "homePage": ""
+}
